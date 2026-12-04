@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Iterator
+        var a=[1,2,3,4,5,6];
+       
+        d=a[Symbol.iterator]();
+        document.write(JSON.stringify(d.next()));
+        document.write(JSON.stringify(d.next()));
+        document.write(JSON.stringify(d.next()));
+        document.write(JSON.stringify(d.next()));
+        document.write(JSON.stringify(d.next()));
+        document.write(JSON.stringify(d.next()));
+        document.write(JSON.stringify(d.next()));
+        document.write(JSON.stringify(d.next()));
+
+        // for (let o of d){
+        //      document.write(o)
+
+        // }
+
+        const z=['a','b','c','d'];
+        const abi=z [Symbol.iterator]();
+        document.write(JSON.stringify(abi.next()));
+        document.write(JSON.stringify(abi.next()));
+        document.write(JSON.stringify(abi.next()));
+        document.write(JSON.stringify(abi.next()));
+        document.write(JSON.stringify(abi.next()));
+
+        // for (let out of abi){
+        //     document.write(out);
+        // }
+
+        // Generator
+        const a=['a','b','c','d','e'];
+        function * anup(){
+            for (d of a){
+                yield d
+            }
+        }
+        document.write(anup(),"<br>")
+        for (let output of anup()){
+            document.write(output);
+        }
+
+    </script>
+</body>
+</html>
