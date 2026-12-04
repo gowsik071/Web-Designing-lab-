@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //  Class Creation
+        class demo{
+            fun(){
+                let a = 10;
+                let b = 20;
+                document.write(a+b,"<br>");
+                
+            }
+        }
+        let a = new demo();
+        a.fun();
+        
+        // Constructor
+        class alpha{
+            constructor(){
+                document.write("Hello World!"
+                    +" This world is full of AI!<br>"
+                );
+            }
+        }
+        new alpha();
+
+        class ramu{
+            constructor(){
+                document.write("Hi this is javascript!","<br>");
+            }
+        }
+        new ramu();
+
+        // Inheritance
+        class student{
+            id_card(){
+                document.write("Check the id card correct spelling name","<br>");
+            }
+        }
+        class child extends student{
+            school(){
+                document.write("Hello Students Welcome to MIT","<br>");
+            }
+        }
+        let obj2=new child();
+        
+        obj2.id_card();
+        obj2.school();
+
+        // Encapsulation
+        class hello{
+            web(id,name){
+                this.id=id;
+                this.name=name;
+            }
+            getid(){
+                document.write(this.id);
+            }
+            getname(){
+                document.write(this.name,"<br>");
+
+            }
+        }
+        let g=new hello();
+        g.web(26," Hello");
+        g.getid();
+        g.getname();
+
+        // Abstraction - Hiding of data
+       class atm{
+         withdraw() {
+             document.write("Money Withdrawn Successfully");
+         }
+       }
+       let obj = new atm();
+    obj.withdraw();
+
+       
+
+
+    </script>
+</body>
+</html>
